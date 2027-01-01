@@ -1,12 +1,9 @@
-grub2-fll-fromiso (0.6.10) UNRELEASED; urgency=medium
-
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
+grub2-fll-fromiso (0.6.10) unstable; urgency=medium
 
   [ Kel Modderman ]
   * Add a README.
 
- -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Sat, 17 Oct 2026 07:37:47 +0200
+ -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Fri, 01 Jan 2027 18:50:01 +0100
 
 grub2-fll-fromiso (0.6.9) unstable; urgency=medium
 
